@@ -10,9 +10,9 @@ UAS Web Service — Sistem Layanan Permintaan & Hasil Laboratorium Klinik melalu
 | Titin Nurjanah | IK2311005 |
 | Enjelika | IK2311043 |
 | Shofi Salzabila | IK2311020 |
-| <Nama Anggota 4> | <NIM Anggota 4> |
 
-**Dosen Pengampu:** `<Nama Dosen Pengampu>`
+
+**Dosen Pengampu:** `Abdul Malik, S.Kom., M.Cs.`
 
 ---
 
