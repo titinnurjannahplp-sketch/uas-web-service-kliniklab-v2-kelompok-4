@@ -8,8 +8,9 @@ UAS Web Service — Sistem Layanan Pengakuan & Hasil Laboratorium Klinik melalui
 | Anggota | NIM |
 | :--- | :--- |
 | Titin Nurjanah | IK2311005 |
-| Enjelika | IK2311043 |
 | Shofi Salzabila | IK2311020 |
+| Serni Barangan | IK2311024 |
+| Sulastri Suba | IK2311033 |
 
 ## 1. Ringkasan Proyek
 
