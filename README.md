@@ -57,7 +57,7 @@ Kolom unik: request_id pada lab_requests dan lab_results.
 
 Timestamp: requested_at, created_at, updated_at dicatat pada tabel transaksi.
 
-3. Teknologi
+## 3. Teknologi
 Backend: PHP 8.1+, Laravel Framework, Laravel Sanctum
 
 Basis Data: MySQL 8.0 (kliniklab_db)
