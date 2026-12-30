@@ -24,23 +24,25 @@ KlinikLab Web Service adalah aplikasi berbasis Laravel dan MySQL (`kliniklab_db`
 
 ## 2. Arsitektur dan Struktur Alur
 
-┌────────────────────────────┐        HTTP / JSON         ┌──────────────────────────────────┐
-│  Klien Web / Postman       │ ─────────────────────────▶ │  RESTful API (routes/api.php)    │
-│  kliniklab.blade.php       │ ◀───────────────────────── │  Laravel + Token Middleware      │
-└────────────────────────────┘                            └───────────────┬──────────────────┘
-                                                                          │
-                                                                          ▼
-                                                          ┌──────────────────────────────────┐
-                                                          │  LabRequestController            │
-                                                          │  Validasi & Logika Bisnis        │
-                                                          └───────────────┬──────────────────┘
-                                                                          │ Eloquent ORM
-                                                                          ▼
-                                                          ┌──────────────────────────────────┐
-                                                          │  MySQL Database (kliniklab_db)   │
-                                                          │  - lab_requests                  │
-                                                          │  - lab_results (FK request_id)   │
-                                                          └──────────────────────────────────┘
+```text
++--------------------------+       HTTP / JSON       +------------------------------------+
+| Klien Web / Postman      | ----------------------> | RESTful API (routes/api.php)       |
+| kliniklab.blade.php      | <---------------------- | Laravel + KlinikLabTokenMiddleware |
++--------------------------+                         +-----------------+------------------+
+                                                                       |
+                                                                       v
+                                                     +------------------------------------+
+                                                     | LabRequestController               |
+                                                     | Validasi & Logika Bisnis           |
+                                                     +-----------------+------------------+
+                                                                       | Eloquent ORM
+                                                                       v
+                                                     +------------------------------------+
+                                                     | MySQL Database (kliniklab_db)      |
+                                                     | - lab_requests                     |
+                                                     | - lab_results (FK request_id)    |
+                                                     +------------------------------------+
+```
 
 ### Aturan Data & Relasi
 - **Kunci relasi:** `lab_results.request_id` → `lab_requests.request_id` (`ON DELETE CASCADE`).
